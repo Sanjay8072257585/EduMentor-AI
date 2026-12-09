@@ -1,0 +1,22 @@
+{
+  "appsail": [
+    {
+      "source": "appsail",
+      "name": "appsail"
+    }
+  ],
+  "functions": {
+    "targets": [
+      "edu_mentor_ai_function"
+    ],
+    "ignore": [
+      "**/venv/**",
+      "**/__pycache__/**",
+      "**/*.pyc"
+    ],
+    "source": "functions"
+  },
+  "client": {
+    "source": "edumentor-client/dist"
+  }
+}

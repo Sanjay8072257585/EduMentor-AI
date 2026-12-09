@@ -1,0 +1,10 @@
+{
+	"command": "python main.py",
+	"build_path": "./",
+	"stack": "python_3_11",
+	"env_variables": {
+		"PORT": "8080"
+	},
+	"memory": 256,
+	"scripts": {}
+}
